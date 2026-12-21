@@ -1,0 +1,4 @@
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.06, "summary": "keyword='events' schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.37, "summary": "table='events' format=full"}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 1.66, "summary": "query='SELECT id, user_id, event_type, page, created_at FROM public.events'"}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 21.39, "summary": "query='SELECT id, user_id, event_type, page, created_at FROM public.events' max_rows=None"}

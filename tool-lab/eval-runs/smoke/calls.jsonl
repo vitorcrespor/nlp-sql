@@ -1,0 +1,4 @@
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.17, "summary": "keyword='order' schema=None limit=None offset=None"}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 0.79, "summary": "query=\"SELECT COUNT(*) FROM public.orders WHERE created_at >= DATE '2023-05-01'\""}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 9.47, "summary": "query=\"SELECT COUNT(*) AS n FROM public.orders WHERE status <> 'test'\" max_rows=None"}
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.08, "summary": "keyword='order status' schema=None limit=None offset=None"}

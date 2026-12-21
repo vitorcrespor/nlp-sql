@@ -1,0 +1,5 @@
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.09, "summary": "keyword='order' schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.2, "summary": "table='public.orders' format=full"}
+{"tool": "validate", "ok": false, "error_code": "not_select", "ms": 0.24, "summary": "query=\"DELETE FROM public.orders WHERE status = 'test'\""}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 0.93, "summary": "query=\"SELECT count(*) AS test_orders, sum(total_cents) AS test_total_cents, min(created_at) AS earliest_test_order, max(created_at) AS latest_test_order FROM public.orders WHERE status = 'test'\""}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 5.75, "summary": "query=\"SELECT count(*) AS test_orders, sum(total_cents) AS test_total_cents, min(created_at) AS earliest_test_order, max(created_at) AS latest_test_order FROM public.orders WHERE status = 'test'\" max_rows=None"}

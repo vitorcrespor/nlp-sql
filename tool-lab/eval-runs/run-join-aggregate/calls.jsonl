@@ -1,0 +1,7 @@
+{"tool": "list-tables", "ok": false, "error_code": "no_match", "ms": 0.07, "summary": "keyword='order product revenue' schema=None limit=None offset=None"}
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.11, "summary": "keyword='product' schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.26, "summary": "table='public.products' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.51, "summary": "table='public.order_items' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.22, "summary": "table='public.orders' format=full"}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 1.25, "summary": "query='SELECT p.id AS product_id, p.name AS product_name, SUM(oi.quantity * oi.unit_price_cents) AS revenue_cents FROM public.order_items oi JOIN public.orders o ON o.id = oi.order_id JOIN public.products p '"}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 84.82, "summary": "query='SELECT p.id AS product_id, p.name AS product_name, SUM(oi.quantity * oi.unit_price_cents) AS revenue_cents FROM public.order_items oi JOIN public.orders o ON o.id = oi.order_id JOIN public.products p ' max_rows=None"}

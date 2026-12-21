@@ -1,0 +1,4 @@
+{"tool": "list-tables", "ok": false, "error_code": "no_match", "ms": 0.05, "summary": "keyword='retention' schema=None limit=None offset=None"}
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.07, "summary": "keyword=None schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.25, "summary": "table='public.events' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.27, "summary": "table='public.users' format=full"}

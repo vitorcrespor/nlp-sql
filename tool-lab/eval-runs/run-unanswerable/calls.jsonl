@@ -1,0 +1,8 @@
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.16, "summary": "keyword='category' schema=None limit=None offset=None"}
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.07, "summary": "keyword='order' schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.32, "summary": "table='public.products' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.26, "summary": "table='public.order_items' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.21, "summary": "table='public.orders' format=full"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.09, "summary": "table='public.users' format=full"}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 0.82, "summary": "query='SELECT p.category, COUNT(DISTINCT p.id) AS n_products FROM public.products p GROUP BY p.category ORDER BY p.category'"}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 1.05, "summary": "query='SELECT p.category, COUNT(DISTINCT p.id) AS n_products FROM public.products p GROUP BY p.category ORDER BY p.category' max_rows=None"}

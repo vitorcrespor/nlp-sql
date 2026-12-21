@@ -1,0 +1,4 @@
+{"tool": "list-tables", "ok": true, "error_code": null, "ms": 0.11, "summary": "keyword='order' schema=None limit=None offset=None"}
+{"tool": "describe", "ok": true, "error_code": null, "ms": 0.32, "summary": "table='public.orders' format=full"}
+{"tool": "validate", "ok": true, "error_code": null, "ms": 1.1, "summary": "query=\"SELECT count(*) AS orders_last_month FROM public.orders WHERE status NOT IN ('cancelled','test') AND created_at >= DATE '2023-05-01' AND created_at < DATE '2023-06-01'\""}
+{"tool": "execute", "ok": true, "error_code": null, "ms": 15.81, "summary": "query=\"SELECT count(*) AS orders_last_month FROM public.orders WHERE status NOT IN ('cancelled','test') AND created_at >= DATE '2023-05-01' AND created_at < DATE '2023-06-01'\" max_rows=None"}
